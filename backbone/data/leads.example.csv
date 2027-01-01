@@ -1,3 +1,0 @@
-name,type,location,why_they_fit,pitch_angle,contact_email,contact_source_url,contact_status,score,approval,send_rank,send_time_ct,status,notes
-Example Creator Agency,creator_agency,Example City,"Fictional agency with weekly sponsored streams","Readiness checks before sponsored streams",hello@example.com,https://example.com/contact,verified,90,Pending,1,08:41:16,awaiting_approval,Fictional example row only
-Example Podcast Studio,podcast_studio,Example Town,"Fictional studio recording daily guest sessions","Studio audio-chain readiness",studio@example.com,https://example.com/about,verify_before_sending,70,Pending,,,researched,Fictional example row only - held until verified
